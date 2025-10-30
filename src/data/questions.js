@@ -1,7 +1,7 @@
 export const questions = [
   {
     id: 1,
-    title: "¿Cuál es tu experiencia en inversión cripto?",
+    title: "¿Cuál es tu experiencia en inversión cripto? 2",
     options: [
       { id: "a", text: "Soy completamente nuevo en cripto", points: { conservative: 3, moderate: 2, aggressive: 1 } },
       { id: "b", text: "He comprado algunas criptos por curiosidad", points: { conservative: 2, moderate: 3, aggressive: 2 } },
